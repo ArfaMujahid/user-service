@@ -1,7 +1,7 @@
 # user-service
 
 Owns user data; the source of truth for whether a user exists. Independent repo,
-consumed as a submodule by the [`AISLCTesting`](https://github.com/arfamujahid12/AISLCTesting) workspace.
+consumed as a submodule by the [`AISLCTesting`](https://github.com/ArfaMujahid/AISLCTesting) workspace.
 
 ```bash
 npm start   # -> http://localhost:8081
